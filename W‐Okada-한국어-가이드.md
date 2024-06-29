@@ -140,7 +140,7 @@ TLDR FIX : Export to Onnx, Reupload the Onnx'd version of model, change voices f
 
 
 ---
-## Audio Setup
+## 오디오 설정
 ---
 
 S. Threshold: The minimum required sound for it to start converting audio, if you raise IN Gain at the top nothing you do here will matter. If its below it is considered silence, hence the name Silence Threshhold
