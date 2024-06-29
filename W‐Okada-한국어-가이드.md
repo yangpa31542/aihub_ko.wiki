@@ -52,8 +52,8 @@
 ## 기타 오디오 설정
 ---
 마이크 잡음제거.
-메이즈 마이크 소리강화 및 잡음 제거[https://youtu.be/7ciu1M3RMP4?si=3TXrQf9iLSp8lg_F]
-해당 영상에서 무료 ai로 잡음제거 해주는 플러그인이 있습니다. 이 부분에서 [https://youtu.be/7ciu1M3RMP4?t=423] 이 영상에서는 무료 버전을 이용하지만 더 좋은 성능을 위해 유료 버전(SuperTone Clear[https://product.supertone.ai/clear])를 이용할 수 도 있습니다. 구매 후 위 부분에 클리어를 추가하시면 됩니다.
+[잡음제거 마이크 소리 강화(메이즈)](https://youtu.be/7ciu1M3RMP4?si=3TXrQf9iLSp8lg_F)
+해당 영상에서 무료 ai로 잡음제거 해주는 플러그인이 있습니다.([바로보기](https://youtu.be/7ciu1M3RMP4?t=423))  이 영상에서는 무료 버전을 이용하지만 더 좋은 성능을 위해 유료 버전([SuperTone Clear](https://product.supertone.ai/clear))를 이용할 수 도 있습니다. 구매 후 위 부분에 클리어를 추가하시면 됩니다.
 
 ---
 ## Opening on Windows
