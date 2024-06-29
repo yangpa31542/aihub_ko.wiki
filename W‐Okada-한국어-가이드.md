@@ -1,19 +1,18 @@
 ---
-## NVIDIA 용 다운받기
+## NVIDIA 용 다운 받기
 ---
 
-!!! Note Nvidia
-	24년 06월 29일 [Version 18a gpu-cuda](https://huggingface.co/wok000/vcclient000/blob/main/MMVCServerSIO_win_onnxgpu-cuda_v.1.5.3.18a.zip)
-!!! GPU가 NVIDIA 버전에 표시되지 않는 경우 [NVIDIA Cuda Toolkit drivers](https://developer.nvidia.com/cuda-downloads) 를 다운로드 하고 
-   설치합니다.   
-	117 or 11.7 / 118 or 11.8, version 120+ / 12+ afaik 는 현재 지원되지 않으며 RVC에서도 동일합니다.
+!!! Nvidia GPU
+  24년 06월 29일 [gpu-cuda 1.5.3.18a](https://huggingface.co/wok000/vcclient000/blob/main/MMVCServerSIO_win_onnxgpu-cuda_v.1.5.3.18a.zip)
+!!! GPU가 NVIDIA 버전에 표시되지 않는 경우 [NVIDIA Cuda Toolkit drivers](https://developer.nvidia.com/cuda-downloads) 를 다운로드 하고 설치합니다.   
+  117 or 11.7 / 118 or 11.8, version 120+ / 12+ afaik 는 현재 지원되지 않으며 RVC에서도 동일합니다.
 
 ---
-## AMD/INTEL GPU 용 다운받기
+## AMD/INTEL GPU 용 다운 받기
 ---
 
 !!! AMD 라데온 & INTEL ARC 
-	24년 6월 29일 기준 [Version 18a directml](https://huggingface.co/wok000/vcclient000/blob/main/MMVCServerSIO_win_onnxdirectML-cuda_v.1.5.3.18a.zip) 
+  24년 6월 29일 기준 [Version 18a directml](https://huggingface.co/wok000/vcclient000/blob/main/MMVCServerSIO_win_onnxdirectML-cuda_v.1.5.3.18a.zip) 
 
 !!! AMD 라데온 이라면 공식 메인라인 RVC를 사용하고 수동으로 설치하는 이 방법을 적극 권장합니다. [DirectML용 다운받기 ](https://github.com/Blanc-dot/RVC-test/releases), 한 다음 [설치전 참고하세요](https://github.com/Enrop/RVC-test/blob/main/README.md)
 
@@ -21,33 +20,34 @@
 ## Mac 용 다운받기
 ---
 
-!!! Note MAC (인텔 기반 MAC은 작동되지 않음) 
-	24년 6월 29일 기준 [17b Mac 버전](https://huggingface.co/wok000/vcclient000/resolve/main/MMVCServerSIO_mac_onnxcpu-nocuda_v.1.5.3.17b.zip) 
+!!! MAC (인텔 기반 MAC은 작동되지 않음) 
+  24년 6월 29일 기준 [17b Mac 버전](https://huggingface.co/wok000/vcclient000/resolve/main/MMVCServerSIO_mac_onnxcpu-nocuda_v.1.5.3.17b.zip) 
+
+** 24년 6월 29일 현재 2.0.xx 버전이 있습니다. 하지만 사용하지 않습니다. 대부분의 보이스 모델의 경우 RMVPE기반으로 제작되어 있습니다만, 2.0의 경우 RMVPE가 빠져 있어 제대로된 성능이 나오지 않고 있어서 사용을 권장하지 않습니다.
+
 
 ---
 ## 온라인 호스팅 대안
 ---
 !!! Note Colab/Kaggle
-	[Hina Colab Mod](https://colab.research.google.com/github/hinabl/voice-changer-colab/blob/master/Hina_Modified_Realtime_Voice_Changer_on_Colab.ipynb)
-	[Hina Kaggle Mod](https://www.kaggle.com/code/hinabl/public-w-okada-voice-changer)
+  [Hina Colab Mod](https://colab.research.google.com/github/hinabl/voice-changer-colab/blob/master/Hina_Modified_Realtime_Voice_Changer_on_Colab.ipynb)
+  [Hina Kaggle Mod](https://www.kaggle.com/code/hinabl/public-w-okada-voice-changer)
 
 ---
-## Virtual Audio Cables (필수: 가상케이블)
+## Virtual Audio Cables (필수: 가상 오디오 케이블)
 ---
 
-!!! Note 윈도우용 가상 케이블
-	[VAC (Virtual-Audio-Cable by Muzychenko)](https://software.muzychenko.net/freeware/vac470lite.zip) - this virtual cable is called Line 1 on In/Output, if you look it up yourself make sure you get the LITE version it'll come as a ZIP.
-	[VB Audio Virtual Cable](https://vb-audio.com/Cable/) - this virtual cable is the voicemeeter one, Input is called VB Cable Output, while output is reversed, however, it is unironically just terrible, never use this. the other one is just better in every way.
+!!! 윈도우용 가상 케이블
+  [VAC (Virtual-Audio-Cable by Muzychenko)](https://software.muzychenko.net/freeware/vac470lite.zip) - this virtual cable is called Line 1 on In/Output, if you look it up yourself make sure you get the LITE version it'll come as a ZIP.
+  [VB Audio Virtual Cable](https://vb-audio.com/Cable/) - this virtual cable is the voicemeeter one, Input is called VB Cable Output, while output is reversed, however, it is unironically just terrible, never use this. the other one is just better in every way.
 
 - ==VAC by Muzychenko== you should run ` setup64`  after extracting the zip to a new folder not the 64a just the regular 64, you do not need admin for it, and you do not need to restart your computer.
 
 - ==VB Audio Virtual Cable== you should extract the zip to a new folder and run ` VBCABLE_Setup_x64`  as ` ADMINISTRATOR` you will then need to restart your computer
 
-!!! Note Mac 용 가상 케이블
-	[블랙홀 가상 오디오 케이블](https://existential.audio/blackhole/) 
-	[VB-Audio](https://vb-audio.com/Cable/)
-
-
+!!! Mac 용 가상 케이블
+  [블랙홀 가상 오디오 케이블](https://existential.audio/blackhole/) 
+  [VB-Audio](https://vb-audio.com/Cable/)
 
 보이스 체인저를 실제 마이크 입력으로 사용하는데 필요한 프로그램들입니다. 가상케이블을 사용하지 않으면 보이스체인저에서 나오는 소리(변조된 소리)가 외부로 출력되지 않습니다.
 
