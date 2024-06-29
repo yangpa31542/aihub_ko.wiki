@@ -1,23 +1,4 @@
 ---
-# W-Okada 한국어 가이드
----
-
-[TOC2]
-
-
----
-# Tutorial
----
-!!! Above the tutorial has plenty of unique information that you should go through and learn about
-
-!!! Note You download based off of your GPU...
-	You EXTRACT the ENTIRE ZIP ideally to your DESKTOP,
-	You go into the folder and run the START_HTTP file if you are doing a 1 PC setup, aka -20% CPU & GPU usage on AVG. Locking in game FPS is ideal if you are doing this.
-	You run the START_HTTPS file if you are doing a 2 PC setup, aka you have 2 PC's one of which is running this file, and another is accessing it via a CHROME based browser tab.
-
-If you don't have a GPU, either local install the NVIDIA version, or go to the google colab version which will just run better than pure CPU
-
----
 ## NVIDIA 용 다운받기
 ---
 
