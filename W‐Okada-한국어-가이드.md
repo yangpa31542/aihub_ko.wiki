@@ -38,33 +38,22 @@
 ---
 
 !!! 윈도우용 가상 케이블
-  [VAC (Virtual-Audio-Cable by Muzychenko)](https://software.muzychenko.net/freeware/vac470lite.zip) - this virtual cable is called Line 1 on In/Output, if you look it up yourself make sure you get the LITE version it'll come as a ZIP.
-  [VB Audio Virtual Cable](https://vb-audio.com/Cable/) - this virtual cable is the voicemeeter one, Input is called VB Cable Output, while output is reversed, however, it is unironically just terrible, never use this. the other one is just better in every way.
-
-- ==VAC by Muzychenko== you should run ` setup64`  after extracting the zip to a new folder not the 64a just the regular 64, you do not need admin for it, and you do not need to restart your computer.
-
-- ==VB Audio Virtual Cable== you should extract the zip to a new folder and run ` VBCABLE_Setup_x64`  as ` ADMINISTRATOR` you will then need to restart your computer
-
+  [VAC (Virtual-Audio-Cable by Muzychenko)](https://software.muzychenko.net/freeware/vac470lite.zip) - Lite 버전(무료) 받아서 설치하신 후 재부팅하면 됩니다.
+  
 !!! Mac 용 가상 케이블
   [블랙홀 가상 오디오 케이블](https://existential.audio/blackhole/) 
   [VB-Audio](https://vb-audio.com/Cable/)
 
-보이스 체인저를 실제 마이크 입력으로 사용하는데 필요한 프로그램들입니다. 가상케이블을 사용하지 않으면 보이스체인저에서 나오는 소리(변조된 소리)가 외부로 출력되지 않습니다.
+보이스 체인저를 실제 마이크 입력으로 사용하는데 필요한 프로그램들 입니다. 가상 케이블을 사용하지 않으면 보이스체인저에서 나오는 소리(변조된 소리)가 외부로 출력되지 않습니다.
 
 선택한 가상 케이블(VAC Lite)를 설치한 후 WIN+R 열기 'mmsys.cpl' 를 입력하고 기본 오디오 창치를 헤드폰 및 마이크로 다시 변경하고 일반 장치 기본 값과 통신 장치 기본 값을 변경해야 합니다.
 
 ---
-## Updating
+## 기타 오디오 설정
 ---
-
-When updating rename your original folder, download your updated one and try it, if it works, you can copy paste your old model_dir folder to instantly have all your old models back, (every update ive done has worked like that)
-
-if you yolo and want to delete things immediately keep the following
-* model_dir folder if you want to keep your models
-* your shortcut to start_http.bat this realistically should be somewhere else anyways? but in case it's bugged and has to be in the folder still
-* VBS script if you made it.
-
-Just remember to change your extra, chunk, and audio settings back to one value higher than revert as sometimes it'll display the wrong values.
+마이크 잡음제거.
+메이즈 마이크 소리강화 및 잡음 제거[https://youtu.be/7ciu1M3RMP4?si=3TXrQf9iLSp8lg_F]
+해당 영상에서 무료 ai로 잡음제거 해주는 플러그인이 있습니다. 이 부분에서 [https://youtu.be/7ciu1M3RMP4?t=423] 이 영상에서는 무료 버전을 이용하지만 더 좋은 성능을 위해 유료 버전(SuperTone Clear[https://product.supertone.ai/clear])를 이용할 수 도 있습니다. 구매 후 위 부분에 클리어를 추가하시면 됩니다.
 
 ---
 ## Opening on Windows
