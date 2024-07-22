@@ -5,7 +5,7 @@
 !!! Nvidia GPU
   24년 06월 29일 [gpu-cuda 1.5.3.18a](https://huggingface.co/wok000/vcclient000/blob/main/MMVCServerSIO_win_onnxgpu-cuda_v.1.5.3.18a.zip)
 !!! GPU가 NVIDIA 버전에 표시되지 않는 경우 [NVIDIA Cuda Toolkit drivers](https://developer.nvidia.com/cuda-downloads) 를 다운로드 하고 설치합니다.   
-  117 or 11.7 / 118 or 11.8, version 120+ / 12+ afaik 는 현재 지원되지 않으며 RVC에서도 동일합니다.
+  117 or 11.7 / 118 or 11.8, version 120+ / 12+ afaik 는 현재 지원되지 않으며 RVC에서도 동일합니다.</br>
 ** cpu 버그 개선버전 - [001](https://github.com/deiteris/voice-changer/releases/download/b2186/voice-changer-windows-amd64-cuda.zip.001) , [002](https://github.com/deiteris/voice-changer/releases/download/b2186/voice-changer-windows-amd64-cuda.zip.002)
 
 ---
@@ -15,7 +15,7 @@
 !!! AMD 라데온 & INTEL ARC 
   24년 6월 29일 기준 [Version 18a directml](https://huggingface.co/wok000/vcclient000/blob/main/MMVCServerSIO_win_onnxdirectML-cuda_v.1.5.3.18a.zip) 
 
-!!! AMD 라데온 이라면 공식 메인라인 RVC를 사용하고 수동으로 설치하는 이 방법을 적극 권장합니다. [DirectML용 다운받기 ](https://github.com/Blanc-dot/RVC-test/releases), 한 다음 [설치전 참고하세요](https://github.com/Enrop/RVC-test/blob/main/README.md)
+!!! AMD 라데온 이라면 공식 메인라인 RVC를 사용하고 수동으로 설치하는 이 방법을 적극 권장합니다. [DirectML용 다운받기 ](https://github.com/Blanc-dot/RVC-test/releases), 한 다음 [설치전 참고하세요](https://github.com/Enrop/RVC-test/blob/main/README.md)</br>
 ** AMD/Intel용 개선버전 - [다운로드](https://github.com/deiteris/voice-changer/releases/download/b2186/voice-changer-windows-amd64-dml.zip)
 
 ---
