@@ -10,6 +10,11 @@
 
 5. 윈도우 검색에 Flex 치면 FlexASIO GUI를 실행.
 들어가면
+![flexasiogui](https://github.com/user-attachments/assets/d95873e0-71e7-4799-b629-acfd502c698d)
+Input Device 에서 자신의 마이크 선택
+Output Device 에서 자신의 가상 케이블 선택 후 Seve to Default FlexASIO toml 버튼 클릭하면 저장됨.
+
+끗
 
 
 
