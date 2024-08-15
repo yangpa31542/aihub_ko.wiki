@@ -7,7 +7,7 @@
 !!! GPU가 NVIDIA 버전에 표시되지 않는 경우 [NVIDIA Cuda Toolkit drivers](https://developer.nvidia.com/cuda-downloads ) 를 다운로드 하고 설치합니다.   
   117 or 11.7 / 118 or 11.8, version 120+ / 12+ afaik 는 현재 지원되지 않으며 RVC에서도 동일합니다.
 
-** amd cpu 버그 개선버전 b2277 https://github.com/deiteris/voice-changer - [001](https://github.com/deiteris/voice-changer/releases/download/b2277/voice-changer-windows-amd64-cuda.zip.001) , [002](https://github.com/deiteris/voice-changer/releases/download/b2277/voice-changer-windows-amd64-cuda.zip.002) 인텔 13세대 14세대는 해당하지 않습니다.
+** amd cpu 버그 개선버전 b2300 https://github.com/deiteris/voice-changer - [001](https://github.com/deiteris/voice-changer/releases/download/b2300/voice-changer-windows-amd64-cuda.zip.001) , [002](https://github.com/deiteris/voice-changer/releases/download/b2300/voice-changer-windows-amd64-cuda.zip.002) 인텔 13세대 14세대는 해당하지 않습니다.
 
 ---
 ## AMD/INTEL GPU 용 다운 받기
