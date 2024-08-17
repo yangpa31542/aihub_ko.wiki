@@ -3,9 +3,10 @@
 3. [.Net 런타임 6.0](https://dotnet.microsoft.com/en-us/download/dotnet/6.0/runtime?cid=getdotnetcore) 다운로드 후 설치
 4. 제어판 > 소리 설정에서 마이크 및 스피커 기타 헤드셋등 한글로 되어있는 장치 이름을 영문으로 변경해줍니다.
 재생 장치, 출력 장치 모두
-![flexasio1](https://github.com/user-attachments/assets/9cfe6108-d83f-4e1c-8cdd-6f8e92558757)
+<center>
+![flexasio1](https://github.com/user-attachments/assets/9cfe6108-d83f-4e1c-8cdd-6f8e92558757)</br>
 ![flexasio2](https://github.com/user-attachments/assets/2b20b498-b082-4d76-bf92-33bd792f0fd4)
-
+</center>
 바꾼 후 재부팅
 
 5. 윈도우 검색에 Flex 치면 FlexASIO GUI를 실행.
