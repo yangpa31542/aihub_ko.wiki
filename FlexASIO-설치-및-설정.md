@@ -13,6 +13,7 @@
 ![flexasiogui](https://github.com/user-attachments/assets/d95873e0-71e7-4799-b629-acfd502c698d)
 Input Device 에서 자신의 마이크 선택
 Output Device 에서 자신의 가상 케이블 선택 후 Seve to Default FlexASIO toml 버튼 클릭하면 저장됨.
+** 버퍼 사이즈 마이크 샘플레이트 40k인경우 1920~ 48k 2048 쓰시면 됩니다.
 
 끗
 
