@@ -60,7 +60,7 @@
 해당 영상에서 무료 ai로 잡음제거 해주는 플러그인이 있습니다.([바로보기](https://youtu.be/7ciu1M3RMP4?t=423))  이 영상에서는 무료 버전을 이용하지만 더 좋은 성능을 위해 유료 버전([SuperTone Clear](https://product.supertone.ai/clear))를 이용할 수 도 있습니다. 구매 후 위 부분에 클리어를 추가하시면 됩니다.
 
 ---
-## Opening on Windows
+## 윈도우에서
 ---
 
 이 가이드 또는 HuggingFace에서 다운로드한 ZIP 파일을 압축 해제합니다. (둘 중 어디서 받아도 동일합니다)
@@ -82,7 +82,7 @@ start_http 가 CMD 창에서 실행되면 절대 닫지 마세요.
 모든 다운로드가 완료될 때까지 기다리면 자동으로 보이스 체인저가 실행됩니다.
 
 ---
-## Opening on Mac
+## 맥OS에서
 ---
 
 다운로드한 파일을 압축 해제합니다.
@@ -98,7 +98,7 @@ start_http 가 CMD 창에서 실행되면 절대 닫지 마세요.
 즉, 핵심은 MMVCServerSIO 를 먼저 실행한 뒤 startHTTP.command 를 실행하는 것입니다.
 
 ---
-## Opening On Multi PC setups
+## PC 설정
 ---
 
 호스트 머신(= 성능 부담을 지고 다른 PC에 보이스 체인저를 제공하는 PC)에서:
@@ -119,7 +119,7 @@ CMD를 열고 ipconfig 를 입력합니다.
 예: 192.168.1.123:18888
 
 ---
-## Uploading Models NVIDIA MAC & Colab/Kaggle
+## 모델 업로드: NVIDIA, Mac & Colab/Kaggle
 ---
 
 Okada를 열었다면 edit 버튼을 찾아 클릭합니다.
@@ -141,7 +141,7 @@ Kaggle 사용자라면 두 파일을 모두 정상적으로 업로드할 수 있
 
 
 ---
-## Uploading Models AMD/INTEL GPUs and fixing it's laggy issue
+## 모델 업로드: AMD/INTEL GPU 및 렉 문제 해결
 ---
 
 Okada를 열었다면 edit 버튼을 찾아 클릭합니다.
@@ -195,7 +195,7 @@ IN Gain을 올리면 마이크의 배경 소음도 함께 증가합니다.
 SteelSeries Sonar 같은 프로그램을 사용하면 소리가 Okada에 전달되기 전에 불필요한 잡음을 제거할 수 있습니다.
 
 ---
-## How to Find Settings for Gaming
+## 게임용 설정 찾는 방법
 ---
 
 -게임용 기본 설정인 192 Chunk 와 8192 Extra 로 시작하세요.
