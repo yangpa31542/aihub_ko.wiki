@@ -63,160 +63,231 @@
 ## Opening on Windows
 ---
 
-- Unzip your downloaded Zip you acquired from either this guide, or directly from huggingface (it will be the same regardless)
+이 가이드 또는 HuggingFace에서 다운로드한 ZIP 파일을 압축 해제합니다. (둘 중 어디서 받아도 동일합니다)
 
-- Grab the main folder called `MMVCServerSIO` (if you extracted to a new folder) and drag it onto your Desktop.
+압축을 풀었다면 생성된 폴더 중 MMVCServerSIO 폴더를 바탕화면으로 끌어다 놓습니다.
 
-- Open the folder and find `start_http.bat` or `start_http` if you have file extensions hidden and run it, 
+폴더를 열고 start_http.bat(파일 확장자를 숨긴 경우 start_http)을 실행합니다.
 
-	- if it instantly closes, click the top bar showing file path, and type `cmd`
+실행하자마자 창이 즉시 닫힌다면, 상단 경로 표시줄을 클릭하고 cmd 를 입력해 CMD 창을 엽니다.
 
-	- if the cmd window doesn't show your folders file path, aka Desktop\MMVCServerSIO you need to type `cd Path\to\Desktop\MMVCServerSIO` where Path\to\Desktop is your actual file path, you can copy it from the file explorer window by clicking that top bar again and instead of typing, just pressing `ctrl+c` and pasting it with `ctrl+v` then you just type `start_http.bat` in the cmd window to launch the voice changer, this should make the normal double clicking of bat work after it installs everything
+CMD 창의 현재 경로가 Desktop\MMVCServerSIO 같은 실제 폴더 경로가 아니라면
+cd Path\to\Desktop\MMVCServerSIO 를 입력해야 합니다.
+여기서 Path\to\Desktop 은 실제 바탕화면 경로입니다.
+파일 탐색기 상단 경로 표시줄을 클릭 후 ctrl+c 로 복사하고, CMD에서 ctrl+v 로 붙여 넣을 수 있습니다.
+마지막으로 CMD 창에 start_http.bat 을 입력하면 음성 변환기가 실행됩니다.
+모든 설치가 완료된 후에는 bat 파일 더블 클릭도 정상적으로 동작합니다.
 
-- Once start_http is running in your CMD window DO NOT CLOSE IT, let it fully download everything, It will launch the voice changer after everything downloads
+start_http 가 CMD 창에서 실행되면 절대 닫지 마세요.
+모든 다운로드가 완료될 때까지 기다리면 자동으로 보이스 체인저가 실행됩니다.
 
 ---
 ## Opening on Mac
 ---
 
-- Unzip the downloaded file.
+다운로드한 파일을 압축 해제합니다.
 
-   - Next, run `MMVCServerSIO` by holding down the `control key` and `clicking on it` (or right-click to run it). If a message appears stating that the developer cannot be verified, run it again by holding down the control key and clicking it (or right-click to run it). The terminal will open and the process will finish within a few seconds.
+먼저 MMVCServerSIO 를 control 키를 누른 채 클릭(또는 우클릭)하여 실행합니다.
+개발자를 확인할 수 없다는 메시지가 뜬다면 동일한 방식으로 한 번 더 실행하면 됩니다.
+그러면 터미널이 열리고 몇 초 안에 과정이 완료됩니다.
 
-   - Next, execute the `startHTTP.command` by holding down the `control key` and `clicking on it` (or you can also right-click to run it). If a message appears stating that the developer cannot be verified, repeat the process by holding down the control key and clicking on it (or perform a right-click to run it). A terminal will open, and the launch process will begin.
+다음으로 startHTTP.command 를 control 키를 누른 채 클릭(또는 우클릭)하여 실행합니다.
+역시 개발자 확인 메시지가 뜨면 동일하게 다시 실행합니다.
+터미널이 열리고 실행 과정이 시작됩니다.
 
-- In other words, the key is to run both `MMVCServerSIO` and `startHTTP.command`. Specifically running `MMVCServerSIO` first.
-
+즉, 핵심은 MMVCServerSIO 를 먼저 실행한 뒤 startHTTP.command 를 실행하는 것입니다.
 
 ---
 ## Opening On Multi PC setups
 ---
 
-On host machine aka the one that will be giving the voice changer to other computers and taking the performance hit
-- Open `CMD` and type `ipconfig`
-- the `ipv4 address` listed here is what you will need to type on your other machine followed by `:18888`
-- Run the `start_https` file (or starthttps.command if mac) and go to your other computer / if for whatever reason it doesn't work, you can use the `start_http` (starthttp.command if mac) file instead
-- Open a CHROME based browser, if you want the lightest one possible, grab Ungoogled Chromium,
-- in the browser tab type `ip:18888`, where the `ip` is what you got from the `CMD` window before
-EX: 192.168.1.123:18888
+호스트 머신(= 성능 부담을 지고 다른 PC에 보이스 체인저를 제공하는 PC)에서:
 
+CMD를 열고 ipconfig 를 입력합니다.
+
+여기 표시되는 IPv4 address 가 다른 컴퓨터에서 입력해야 하는 값입니다.
+이 IP 뒤에 :18888 을 붙여 접속합니다.
+
+호스트 PC에서 start_https 파일(또는 Mac이라면 starthttps.command)을 실행합니다.
+만약 작동하지 않는다면 start_http(Mac은 starthttp.command) 를 대신 사용할 수 있습니다.
+
+다른 컴퓨터에서는 Chrome 기반 브라우저를 사용합니다.
+가장 가벼운 브라우저를 원한다면 Ungoogled Chromium을 사용할 수 있습니다.
+
+브라우저 주소창에 ip:18888 형식으로 입력합니다.
+여기서 ip 는 CMD에서 확인한 IPv4 주소입니다.
+예: 192.168.1.123:18888
 
 ---
 ## Uploading Models NVIDIA MAC & Colab/Kaggle
 ---
 
-- When you have Okada Open, Look for the `edit` button and press it
-	- Pick any slot you want, even if there is already a model there and press `upload`
-	- You do not need to change the model type off of `RVC` as it supports v1 & v2 and any model you get from AI HUB will be RVC, unless you have a different model type like from `SVC` or `BEATRICE` it should always be `RVC`
-	- You do not need to select `INDEX` at all, in my opinion it is not worth using, but you can also upload it too.
+Okada를 열었다면 edit 버튼을 찾아 클릭합니다.
 
-Colab Users do not upload an index file if you are uploading from inside the Web UI as it will just freeze and never let you do so. Just the model.pth is all colab can take in one go. That is your fix to being able to upload models, otherwise follow the tutorial and make sure you use Hina's version as it seems to be working,
+원하는 슬롯을 아무거나 선택합니다. 이미 모델이 있어도 상관없으며, upload 를 눌러 업로드합니다.
 
-Kaggle Users I believe you can just upload both normally, but if it freezes follow whats said for Colab
+모델 타입을 RVC 에서 변경할 필요가 없습니다. RVC는 v1 & v2를 모두 지원하며, AI HUB에서 받는 모든 모델은 기본적으로 RVC입니다. SVC나 BEATRICE 같은 다른 유형의 모델을 사용하는 경우가 아니라면 항상 RVC 로 두면 됩니다.
+
+INDEX 파일은 선택할 필요가 없습니다. 개인적으로는 사용할 가치가 없다고 생각합니다. 그래도 원한다면 함께 업로드할 수도 있습니다.
+
+Colab 사용자는 Web UI 내부에서 모델을 업로드할 때 index 파일을 업로드하지 마세요.
+업로드가 멈추고 끝나지 않는 문제가 발생합니다.
+Colab은 한 번에 model.pth 파일만 업로드할 수 있습니다.
+이 방식이 Colab에서 모델 업로드가 되지 않던 문제를 해결하는 방법입니다.
+그 외 과정은 튜토리얼을 그대로 따라 하면 되며, 특히 Hina 버전을 사용하는 것이 가장 잘 작동되는 것으로 보입니다.
+
+Kaggle 사용자라면 두 파일을 모두 정상적으로 업로드할 수 있는 것으로 알고 있습니다.
+하지만 만약 멈춘다면 Colab 사용자에게 안내한 방법을 따라주세요.
+
 
 ---
 ## Uploading Models AMD/INTEL GPUs and fixing it's laggy issue
 ---
 
-- When you have Okada Open, Look for the `edit` button and press it
-	- Pick any slot you want, even if there is already a model there and press `upload`
-	- You do not need to change the model type off of `RVC` as it supports v1 & v2 and any model you get from AI HUB will be RVC, unless you have a different model type like from `SVC` or `BEATRICE` it should always be `RVC`
-	- You do not need to select `INDEX` at all, in my opinion it is not worth using, but you can also upload it too.
-- `AMD` & `ARC` users, you need to select the model you just uploaded, and a new button will appear on the UI called `export to onnx`
-	- you need to press this button and go back through the `edit` menu and overwrite your old model with the new `onnx model` that was just made from pressing that button.
-	- then you need to switch to any other model, and go back to the newly uploaded one for it to register the model type has been changed.
-- Reminder that for AMD & ARC after you have your model in ONNX Form, go through each GPU Selector option and whatever isnt laggy like the rest, will be your GPU and that will be what you leave it selected as, alternatively you can look at task manager and check the performance tab as it should tell you exactly what your GPU is number wise.
-	- You should be on the recommended settings while testing, open task manager and navigate to the performance tab and note what it says about your GPU
+Okada를 열었다면 edit 버튼을 찾아 클릭합니다.
 
-TLDR FIX : Export to Onnx, Reupload the Onnx'd version of model, change voices for files to realize it has changed.
+원하는 슬롯을 아무거나 선택합니다. 이미 모델이 있어도 상관없으며 upload 를 누르면 됩니다.
 
+모델 타입을 RVC 에서 변경할 필요가 없습니다. RVC는 v1 & v2를 모두 지원하며, AI HUB에서 받는 모든 모델은 기본적으로 RVC입니다. SVC 또는 BEATRICE 같은 다른 모델 타입이 아니라면 항상 RVC로 두면 됩니다.
+
+INDEX 파일 또한 선택할 필요가 없습니다. 개인적으로는 사용할 가치가 없다고 생각합니다. 물론 원한다면 업로드할 수도 있습니다.
+
+AMD & ARC 사용자라면, 업로드한 모델을 선택하면 UI에 export to onnx라는 새로운 버튼이 나타납니다.
+
+이 버튼을 눌러 ONNX 모델을 생성한 뒤, 다시 edit 메뉴로 돌아가 방금 생성된 onnx 모델로 기존 모델을 덮어써야 합니다.
+
+그 다음, 다른 모델로 한 번 전환한 뒤 다시 방금 업로드한 모델로 돌아가야 모델 타입이 변경된 것을 인식합니다.
+
+AMD & ARC 사용자에게 중요한 점은, 모델이 ONNX 형식으로 변환된 후 GPU Selector 옵션을 하나씩 모두 테스트해야 한다는 것입니다.
+다른 옵션과 비교해 유독 렉이 없는 옵션이 실제 자신의 GPU이며, 그 옵션을 선택해 사용하면 됩니다.
+또는 작업 관리자(Task Manager) 의 성능 탭에서 자신의 GPU 번호를 직접 확인할 수도 있습니다.
+
+테스트 시에는 반드시 권장 설정을 사용하는 상태여야 하며, 작업 관리자에서 성능 탭을 열어 GPU 정보를 확인해야 합니다.
+
+TLDR 해결법:
+ONNX로 변환(Export to ONNX) → 변환된 ONNX 모델을 다시 업로드 → 다른 목소리로 전환 후 다시 돌아와 변경 사항 인식시키기.
 
 
 ---
 ## 오디오 설정
 ---
 
-S. Threshold: The minimum required sound for it to start converting audio, if you raise IN Gain at the top nothing you do here will matter. If its below it is considered silence, hence the name Silence Threshhold
+S. Threshold:
+오디오 변환이 시작되기 위해 필요한 최소 소리 크기입니다.
+상단의 IN Gain 값을 올리면, 여기서 무엇을 설정하든 적용되지 않습니다.
+이 수치보다 낮으면 무음으로 간주되므로 Silence Threshold 라는 이름이 붙은 것입니다.
 
+INPUT – 당신의 마이크
+OUTPUT – [Virtual Audio Cable](https://rentry.co/VoiceChangerGuide#virtual-audio-cables-mandatory)
 
-INPUT - Your Microphone
-OUTPUT - [Virtual Audio Cable](https://rentry.co/VoiceChangerGuide#virtual-audio-cables-mandatory) this is mandatory so you can actually use the voice changer on other apps.
-MONITOR - Headphones if you want to have live monitoring, this will throw most people off as there is a delay, but its good for the initial test.
+→ 다른 앱에서 보이스 체인저를 사용하려면 반드시 필요합니다.
 
-Client mode is easier, and should work IMMEDIATELY.
-IF Server Mode whatever Driver (ASIO > WASAPI > MME) you pick they all have to match, you also need to have all your SAMPLE RATES match in MMSYS.CPL
+MONITOR – 헤드폰
+→ 실시간 모니터링을 원한다면 사용할 수 있지만, 딜레이가 있어 대부분 사람들에게 혼란을 줄 수 있습니다.
+그래도 초기 테스트에는 유용합니다.
 
-Raising IN gain, raises all the background noise in your mic, get something like SteelSeries Sonar and you can remove all the excess noise before it even hits okada.
+Client Mode 가 더 간단하며, 즉시 작동해야 합니다.
+
+Server Mode 사용 시에는 선택하는 모든 드라이버(ASIO > WASAPI > MME)가 서로 일치해야 합니다.
+또한 MMSYS.CPL(윈도우 사운드 설정)에서 모든 샘플 레이트(Sample Rate) 가 동일해야 합니다.
+
+IN Gain을 올리면 마이크의 배경 소음도 함께 증가합니다.
+SteelSeries Sonar 같은 프로그램을 사용하면 소리가 Okada에 전달되기 전에 불필요한 잡음을 제거할 수 있습니다.
 
 ---
 ## How to Find Settings for Gaming
 ---
 
-- Start with the very basic settings for gaming `192 Chunk` with `8192 Extra`
-	- Launch whatever game you want to be playing, and `CAP YOUR FPS` ideally use `RTSS` to do so
-	- With your FPS capped in game you should change your output in okada to your headphones, so you can hear any audio glitches that will happen when you mess with the chunk value, you will ideally decrease it to as low of a value as you can without it doing the following
-		- lowering fps
-		- causing the voice to stutter or repeat itself
-	- Whatever value you find here should be the chunk value you always use, just get used to the delay it has, and never worry about it again.
-- Lastly you can mess with the Extra value, aka something that can increase clarity on your voice, it's not much but keep in mind it does use more CPU usage the higher it goes.
+-게임용 기본 설정인 192 Chunk 와 8192 Extra 로 시작하세요.
 
+플레이하려는 게임을 실행한 뒤 반드시 FPS 제한(CAP YOUR FPS) 을 걸어야 합니다. 이를 위해 RTSS 사용을 권장합니다.
+
+FPS가 제한된 상태에서 Okada의 출력(Output)을 헤드폰으로 변경합니다.
+이렇게 하면 Chunk 값을 조절할 때 생기는 오디오 글리치(끊김, 딜레이 등)를 직접 들을 수 있습니다.
+목표는 아래 문제가 발생하지 않는 선에서 Chunk 값을 가능한 한 낮추는 것입니다:
+
+FPS 감소
+
+음성이 버벅거리거나 반복되는 현상
+
+이렇게 테스트하여 찾은 값이 앞으로 항상 사용할 최적 Chunk 값입니다.
+그 값에 따른 딜레이는 곧 익숙해지니 신경 쓰지 않아도 됩니다.
+
+마지막으로 Extra 값을 조절할 수 있습니다.
+이 값은 음성의 선명도를 조금 향상시키지만, 수치가 높아질수록 CPU 사용량도 증가한다는 점을 기억하세요.
 
 ---
 # Settings (Baseline)
 ---
 
-!!! Note If what is listed isn't clear output wise, go to the next largest value for chunk, ex: 96 ➡️ 112 ➡️ 128 etc.
-	Reminder that if you are on AMD or INTEL ARC you have to EXPORT your VOICE MODEL to ONNX, and REUPLOAD the model.
+<html>
+<body>
+<!--StartFragment--><p data-start="117" data-end="207">!!! Note<br data-start="125" data-end="128">
+현재 표시된 출력 설정이 명확하지 않다면, <strong data-start="152" data-end="179">Chunk 값을 한 단계씩 크게 올리세요.</strong><br data-start="179" data-end="182">
+예: <code data-start="185" data-end="207">96 ➡️ 112 ➡️ 128 ...</code></p>
+<p data-start="209" data-end="273">AMD 또는 INTEL ARC 사용자라면 <strong data-start="232" data-end="273">반드시 모델을 ONNX로 EXPORT한 후 다시 업로드해야 합니다.</strong></p>
+<p data-start="275" data-end="357">FCPE가 출시되었습니다.<br data-start="289" data-end="292">
+→ 더 적은 자원 사용, 더 낮은 Chunk에서도 동작 가능<br data-start="325" data-end="328">
+→ 음질은 약간 떨어지지만 <strong data-start="343" data-end="357">사용할 가치 충분함</strong></p>
+<hr data-start="359" data-end="362">
+<h3 data-start="364" data-end="407">GPU Chart for Known Working Chunk&amp;Extra</h3>
+<hr data-start="408" data-end="411">
+<h4 data-start="413" data-end="430">Nvidia GPU's</h4>
+<div class="TyagGW_tableContainer"><div tabindex="-1" class="group TyagGW_tableWrapper flex w-fit flex-col-reverse">
+Nvidia GPU’s | Chunk+Extra | 랙 있음? Chunk를 올리세요
+-- | -- | --
+RTX 40-series | 80 chunk + 16384 extra | 96 chunk + 16384 extra
+RTX 30-series | 96 chunk + 16384 extra | 112 chunk + 16384 extra
+RTX 20-series | 112 chunk + 16384 extra | 128 chunk + 16384 extra
+GTX 16-series | 128 chunk + 8192 extra | 192 chunk + 8192 extra
+GTX 10-series | 128 chunk + 8192 extra | 192 chunk + 8192 extra
 
-FCPE has released, use this, less resources, technically can run lower chunks, but it is slightly worse in "quality" but it's definitely worth using.
-
----
-### GPU Chart for Known Working Chunk&Extra
----
-
-Nvidia GPU's | Chunk+Extra | Laggy? Raise the chunk
-:----: | :----: | :----:
-RTX 40-series   | 80 chunk +16384 extra | 96 chunk +16384 extra
-RTX 30-series  | 96 chunk +16384 extra | 112 chunk +16384 extra
-RTX 20-series  | 112 chunk +16384 extra | 128 chunk +16384 extra
-GTX 16-series  | 128 chunk +8192 extra | 192 chunk +8192 extra
-GTX 10-series  | 128 chunk +8192 extra | 192 chunk +8192 extra
-
------
-
-AMD GPU's | Chunk+Extra | Export to ONNX
-:----: | :----: | :----:
-7xxx XT cards | 112 chunk +16384 extra | 128 chunk +16384 extra
-6xxx XT cards | 128 chunk +16384 extra | 192 chunk +16384 extra
-5xxx XT cards | 192 chunk +8192 extra | 256 chunk +8192 extra
-RX 580 | 192 chunk + 8192 extra | 256 chunk +8192 extra
-RX 570 | 192 chunk + 8192 extra | 256 chunk +8192 extra
-RX 560 | 256 chunk + 8192 extra | 384 chunk +8192 extra
-
------
-
-!!! Note Mac RMVPE_ONNX ➡️ CREPE_TINY - credit to @elektroeblan for showing settings
-	Macbook pro M1 - 192 chunk 8-16k extra
-	Macbook pro M2 - 192 chunk, 8-16k extra
-
-!!! Note Colab & Kaggle Always RMVPE or RMVPE_ONNX
-	Colab NO INDEX : f0-RMVPE_ONNX, Chunk 96, Extra8192
-	Colab WITH INDEX : f0-RMVPE_ONNX, Chunk 112, Extra4096
-	Kaggle P100 GPU : f0-RMVPE_ONNX, Chunk 64, Extra8192
-> This is best case scenario, aka good internet speeds. The slower your internet, the higher the chunk value will have to be, for online hosted instances.
-- normal users with avg internet, ie under 100mbps should start with 192 chunk, and the same extra values as above
-
-!!! Note Advanced Settings
-	Protocol : Sio or Rest (try both and see what you prefer)
-	Crossfade 4096 start 0.2 end 0.8
-	Trancate 300
-	Silencefront Off
-	Protect 0.5
-	RVC Quality Low, changing to high CRANKS that GPU and CPU usage, for basically no real difference
-
-!!! DO NOT click the PASSTHRU button, doing so sends your ACTUAL VOICE and no longer sends the VOICE CHANGED one. Passthru for most people is completely and utterly useless. You want this to be GLOWING GREEN at all times
-
-
+</div></div>
+<hr data-start="1289" data-end="1294">
+<p data-start="1296" data-end="1384">!!! Note<br data-start="1304" data-end="1307">
+<strong data-start="1307" data-end="1339">Mac RMVPE_ONNX ➡️ CREPE_TINY</strong><br data-start="1339" data-end="1342">
+credit to @elektroeblan for the settings</p>
+<ul data-start="1385" data-end="1472">
+<li data-start="1385" data-end="1428">
+<p data-start="1387" data-end="1428">Macbook Pro M1 — 192 chunk, 8–16k extra</p>
+</li>
+<li data-start="1429" data-end="1472">
+<p data-start="1431" data-end="1472">Macbook Pro M2 — 192 chunk, 8–16k extra</p>
+</li>
+</ul>
+<hr data-start="1474" data-end="1477">
+<p data-start="1479" data-end="1535">!!! Note<br data-start="1487" data-end="1490">
+<strong data-start="1490" data-end="1535">Colab &amp; Kaggle은 항상 RMVPE 또는 RMVPE_ONNX 사용</strong></p>
+<p data-start="1537" data-end="1711">Colab NO INDEX : <code data-start="1554" data-end="1569">f0-RMVPE_ONNX</code>, Chunk 96, Extra 8192<br data-start="1591" data-end="1594">
+Colab WITH INDEX : <code data-start="1613" data-end="1628">f0-RMVPE_ONNX</code>, Chunk 112, Extra 4096<br data-start="1651" data-end="1654">
+Kaggle P100 GPU : <code data-start="1672" data-end="1687">f0-RMVPE_ONNX</code>, Chunk 64, Extra 8192</p>
+<blockquote data-start="1713" data-end="1793">
+<p data-start="1715" data-end="1793">이는 <strong data-start="1718" data-end="1738">최적 상황(좋은 인터넷 속도)</strong> 기준입니다.<br data-start="1745" data-end="1748">
+인터넷이 느릴수록 온라인 인스턴스 사용 시 Chunk 값을 더 높여야 합니다.</p>
+</blockquote>
+<ul data-start="1795" data-end="1869">
+<li data-start="1795" data-end="1869">
+<p data-start="1797" data-end="1869">일반적인 인터넷(100Mbps 미만) 사용자라면 <strong data-start="1824" data-end="1837">192 chunk</strong> 로 시작하고, Extra 값은 위와 동일하게 사용하세요.</p>
+</li>
+</ul>
+<hr data-start="1871" data-end="1874">
+<p data-start="1876" data-end="1904">!!! Note Advanced Settings</p>
+<pre class="overflow-visible!" data-start="1905" data-end="2115"><div class="contain-inline-size rounded-2xl corner-superellipse/1.1 relative bg-token-sidebar-surface-primary"><div class="sticky top-9"><div class="absolute end-0 bottom-0 flex h-9 items-center pe-2"><div class="bg-token-bg-elevated-secondary text-token-text-secondary flex items-center gap-4 rounded-sm px-2 font-sans text-xs"></div></div></div><div class="overflow-y-auto p-4" dir="ltr"><code class="whitespace-pre!"><span><span><span class="hljs-attr">Protocol :</span></span><span> </span><span><span class="hljs-string">Sio</span></span><span> </span><span><span class="hljs-string">또는</span></span><span> </span><span><span class="hljs-string">Rest</span></span><span> </span><span><span class="hljs-string">(둘</span></span><span> </span><span><span class="hljs-string">다</span></span><span> </span><span><span class="hljs-string">시험해보고</span></span><span> </span><span><span class="hljs-string">더</span></span><span> </span><span><span class="hljs-string">나은</span></span><span> </span><span><span class="hljs-string">쪽</span></span><span> </span><span><span class="hljs-string">선택)</span></span><span>  
+</span><span><span class="hljs-string">Crossfade</span></span><span> </span><span><span class="hljs-number">4096   </span></span><span><span class="hljs-string">start</span></span><span> </span><span><span class="hljs-number">0.2</span></span><span>   </span><span><span class="hljs-string">end</span></span><span> </span><span><span class="hljs-number">0.8</span></span><span>  
+</span><span><span class="hljs-string">Trancate</span></span><span> </span><span><span class="hljs-number">300</span></span><span>  
+</span><span><span class="hljs-string">Silencefront</span></span><span> </span><span><span class="hljs-string">Off</span></span><span>  
+</span><span><span class="hljs-string">Protect</span></span><span> </span><span><span class="hljs-number">0.5</span></span><span>  
+</span><span><span class="hljs-attr">RVC Quality :</span></span><span> </span><span><span class="hljs-string">Low</span></span><span>  
+  </span><span><span class="hljs-string">→</span></span><span> </span><span><span class="hljs-string">High로</span></span><span> </span><span><span class="hljs-string">올리면</span></span><span> </span><span><span class="hljs-string">GPU/CPU</span></span><span> </span><span><span class="hljs-string">사용량이</span></span><span> </span><span><span class="hljs-string">크게</span></span><span> </span><span><span class="hljs-string">증가하지만</span></span><span> </span><span><span class="hljs-string">체감</span></span><span> </span><span><span class="hljs-string">차이는</span></span><span> </span><span><span class="hljs-string">거의</span></span><span> </span><span><span class="hljs-string">없음</span></span><span>
+</span></span></code></div></div></pre>
+<hr data-start="2117" data-end="2120">
+<p data-start="2122" data-end="2296">!!! DO NOT<br data-start="2132" data-end="2135">
+<strong data-start="2135" data-end="2163">PASSTHRU 버튼을 절대 누르지 마세요.</strong><br data-start="2163" data-end="2166">
+이 버튼을 누르면 <strong data-start="2176" data-end="2206">변환된 목소리가 아닌 실제 목소리가 그대로 송출</strong>됩니다.<br data-start="2210" data-end="2213">
+대부분의 사용자에게 Passthru는 완전히 불필요한 기능입니다.<br data-start="2249" data-end="2252">
+이 아이콘은 <strong data-start="2259" data-end="2286">항상 밝은 녹색(GLOWING GREEN)</strong> 상태여야 합니다.</p><!--EndFragment-->
+</body>
+</html>
 ---
 # Useful
 ---
