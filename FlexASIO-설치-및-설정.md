@@ -1,6 +1,9 @@
-1. [FlexASIO](https://github.com/dechamps/FlexASIO/releases/download/flexasio-1.10b/FlexASIO-1.10b.exe) 다운로드 후 설치
-2. [FlexASIO GUI](https://github.com/flipswitchingmonkey/FlexASIO_GUI/releases/download/v0.35/FlexASIO.GUIInstaller_0.35.exe) 다운로드 후 설치
-3. [.Net 런타임 6.0](https://dotnet.microsoft.com/en-us/download/dotnet/6.0/runtime?cid=getdotnetcore) 다운로드 후 설치
+** 파일은 디스코드에서 받아주세요
+** 바이러스 이슈로 링크 삭제함.
+
+1. [FlexASIO]() 후 설치
+2. [FlexASIO GUI]() 다운로드 후 설치
+3. [.Net 런타임 6.0]() 다운로드 후 설치
 4. 제어판 > 소리 설정에서 마이크 및 스피커 기타 헤드셋등 한글로 되어있는 장치 이름을 영문으로 변경해줍니다.
 재생 장치, 출력 장치 모두
 ![flexasio1](https://github.com/user-attachments/assets/9cfe6108-d83f-4e1c-8cdd-6f8e92558757)
