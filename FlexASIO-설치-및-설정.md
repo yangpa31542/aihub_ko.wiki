@@ -1,5 +1,6 @@
 ** 파일은 디스코드에서 받아주세요
-** 바이러스 이슈로 링크 삭제함.
+** 바이러스 이슈로 링크 삭제함. 
+** 디스코드 Ai Korea(https://discord.gg/3p5h6Sbx3j)
 
 1. [FlexASIO]() 후 설치
 2. [FlexASIO GUI]() 다운로드 후 설치
