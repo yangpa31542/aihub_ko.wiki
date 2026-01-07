@@ -1,3 +1,5 @@
+**디스코드 Ai Korea(https://discord.gg/3p5h6Sbx3j)**
+
 ---
 ## NVIDIA 용 다운 받기
 ---
